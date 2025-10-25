@@ -1,0 +1,80 @@
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #F5FAFF; /* soft blue-white background */
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* Header Section */
+header {
+  background-color: #0077B6; /* deep blue header */
+  color: white;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 4px solid #005f8a;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 16px;
+}
+
+/* Section Title */
+section h2 {
+  text-align: center;
+  color: #005f8a;
+  margin-top: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Course Containers */
+.container {
+  background-color: white;
+  border-left: 5px solid #0077B6;
+  margin: 20px auto;
+  padding: 1px 20px;
+  width: 80%;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Course Code + Title */
+.container h3 {
+  color: #0077B6;
+  font-size: 24px;
+  font-family:Cambria;
+  margin-bottom: 2px;
+}
+
+.container small {
+  font-weight: normal;
+  color: #0077B6; /* same blue for harmony */
+}
+
+/* Lecturer Name */
+.container p {
+  color: black;
+  font-size: 16px;
+  font-family:Verdana;
+ padding-left: 50px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 22px;
+  }
+}
